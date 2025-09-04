@@ -1,2 +1,2 @@
 # mobile-2025
-projeto mobile 
+dotnet new console
